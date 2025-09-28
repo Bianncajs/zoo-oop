@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+zoo_data.json
+.vscode/settings.json
